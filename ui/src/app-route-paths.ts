@@ -56,7 +56,7 @@ const APP_ROUTE_DEFINITIONS = {
   apps: { path: "/apps" },
   portals: { path: "/portals" },
   templates: { path: "/templates" },
-  agents: { path: "/settings/agents" },
+  agents: { path: "/agents", aliases: ["/settings/agents"] },
   channels: { path: "/settings/channels", aliases: ["/channels"] },
   connection: { path: "/settings/connection" },
   config: { path: "/settings/general", aliases: ["/config"] },
@@ -82,7 +82,7 @@ const APP_ROUTE_DEFINITIONS = {
   about: { path: "/settings/about" },
   "ai-agents": { path: "/settings/ai-agents", aliases: ["/ai-agents"] },
   "model-setup": { path: "/settings/model-setup", aliases: ["/model-setup"] },
-  "model-providers": { path: "/settings/model-providers", aliases: ["/model-providers"] },
+  "model-providers": { path: "/models", aliases: ["/settings/model-providers", "/model-providers"] },
   // Memory import, sessions, and worktrees are workspace destinations; the
   // /settings/* aliases keep pre-restructure bookmarks and deep links working.
   "memory-import": { path: "/memory-import", aliases: ["/settings/memory-import"] },
