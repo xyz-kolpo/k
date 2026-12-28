@@ -147,13 +147,13 @@ describe("portable theme definition", () => {
   });
 });
 
-it("resolves omitted branding to the claw without critters or a hat and retains authored branding", () => {
+it("resolves omitted branding to K2 without a mascot, critters, or a hat and retains authored branding", () => {
   const defaults = {
-    mascot: "claw",
-    brandName: "OpenClaw",
-    brandIcon: "claw",
-    workingIndicator: "claw",
-    lobsterdex: true,
+    mascot: "none",
+    brandName: "K2",
+    brandIcon: "mark",
+    workingIndicator: "dots",
+    lobsterdex: false,
     communityLinks: true,
     workingPhrases: undefined,
     critters: [],
