@@ -437,7 +437,7 @@ export function readShellView(host: ShellViewHost) {
       if (initialGatewayConnection) {
         return t("connection.workspace.header");
       }
-      // The brand alone: "Ask OpenClaw" has no centered room beside History's three-button pill.
+      // The brand alone: "Ask K2" has no centered room beside History's three-button pill.
       return activeRoute === "custodian"
         ? currentThemeBranding().brandName
         : pageTitleForRoute(
