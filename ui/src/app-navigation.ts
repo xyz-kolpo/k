@@ -27,6 +27,8 @@ type NavigationPresentation = readonly [icon: IconName, titleKey: string, subtit
 // Worktrees is a tab of the Sessions hub, so it is not listed either.
 // Workboard is plugin-owned and enters the zone through its Control UI descriptor.
 export const SIDEBAR_NAV_ROUTES = [
+  "agents",
+  "model-providers",
   "dashboards",
   "usage",
   "cron",
@@ -133,7 +135,13 @@ export type SidebarZoneEntry =
 
 // Below the fixed Users item, the rail starts with Automations, Customize and
 // Usage; every other page waits in the "more" menu until it is pinned.
-export const DEFAULT_SIDEBAR_ENTRIES: string[] = ["route:cron", "route:plugins", "route:usage"];
+export const DEFAULT_SIDEBAR_ENTRIES: string[] = [
+  "route:agents",
+  "route:model-providers",
+  "route:cron",
+  "route:plugins",
+  "route:usage",
+];
 
 /**
  * Parse the compact persisted representation used by browser and synced prefs.
@@ -269,8 +277,6 @@ const SETTINGS_NAVIGATION_GROUPS = [
   {
     labelKey: "nav.settingsGroupAgents",
     routes: [
-      "agents",
-      "model-providers",
       "search",
       "plugin-settings",
       "skill-settings",
@@ -297,8 +303,6 @@ const NON_ADMIN_SETTINGS_ROUTES: ReadonlySet<NavigationRouteId> = new Set([
   "channels",
   "talk",
   "devices",
-  "agents",
-  "model-providers",
   "search",
   "plugin-settings",
   "skill-settings",
