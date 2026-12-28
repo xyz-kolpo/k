@@ -142,3 +142,31 @@
     transform: none;
   }
 }
+
+
+/* K2 identity: a quiet industrial wordmark, not the upstream mascot. */
+.shell--k2 {
+  --k2-signal: #c8793d;
+}
+
+.shell--k2 .sidebar-workspace-header__mark--neutral {
+  border: 1px solid color-mix(in srgb, var(--k2-signal) 52%, var(--border));
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--k2-signal) 12%, var(--panel));
+  color: var(--k2-signal);
+}
+
+.shell--k2 .sidebar-agent-card__name-text {
+  font-family: var(--font-mono, ui-monospace), monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+}
+
+.shell--k2 .control-ui-environment-pill {
+  border: 1px solid var(--k2-hairline);
+  border-radius: 3px;
+  font-family: var(--font-mono, ui-monospace), monospace;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
