@@ -1,5 +1,6 @@
 import type { JSX as SolidJSX } from "@solidjs/web";
 import "../lib/toast-host.tsx";
+import "../styles/k2-workspace.css";
 import { createMemo, createSignal, lazy, onSettled, Show } from "solid-js";
 import { registerModalSurface } from "../components/overlay-registry.ts";
 import {
@@ -178,6 +179,7 @@ export function ApplicationShell(props: {
         onMouseDown={beginNativeWindowDragFromTitlebar}
         class={[
           "shell",
+          "shell--k2",
           {
             "shell--navigation-rail": view().railAvailable,
             "shell--chat": view().chatLikeRoute,
