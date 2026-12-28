@@ -240,6 +240,13 @@ describe("Dynamic route startup bridge", () => {
     expect(reservedRouteSegments.every(isControlUiReservedRouteSegment)).toBe(true);
   });
 
+  it("routes K2 agent and model workspaces with legacy settings aliases", () => {
+    expect(routeIdFromPath("/agents")).toBe("agents");
+    expect(routeIdFromPath("/settings/agents")).toBe("agents");
+    expect(routeIdFromPath("/models")).toBe("model-providers");
+    expect(routeIdFromPath("/settings/model-providers")).toBe("model-providers");
+  });
+
   it("matches mixed-case deep links exactly like the uirouter path key", () => {
     // uirouter lowercases static path keys; a case-sensitive pre-gate would
     // rewrite /Usage to /chat before the router ever saw it.
