@@ -1,0 +1,33 @@
+/* K2 workspace foundation: a restrained, instrument-like shell without replacing
+   OpenClaw's navigation, session, or chat ownership. */
+.shell--k2 {
+  --shell-nav-expanded-width: 272px;
+  --shell-focus-duration: 160ms;
+}
+
+.shell--k2.shell--chat {
+  --shell-content-leading-inset: 16px;
+  background: var(--bg-content, var(--bg));
+}
+
+.shell--k2.shell--chat .sidebar-shell {
+  border-inline-end: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+}
+
+.shell--k2.shell--chat .chat-pane-cache__pane--visible {
+  min-width: 0;
+}
+
+.shell--k2.shell--chat .chat-split-view__cell--active {
+  background: color-mix(in srgb, var(--bg-content, var(--bg)) 96%, var(--panel));
+}
+
+.shell--k2 :is(button, a, [role="button"]):focus-visible {
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell--k2 {
+    --shell-focus-duration: 0ms;
+  }
+}
