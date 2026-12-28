@@ -927,7 +927,7 @@ const startupEnglish = {
     back: "Back",
     forward: "Forward",
     settings: "Settings",
-    askOpenClaw: "Ask OpenClaw",
+    askOpenClaw: "Ask K2",
     askBrand: "Ask {brand}",
     settingsGroupPreferences: "Preferences",
     settingsGroupDevice: "This Mac",
@@ -1039,7 +1039,7 @@ const startupEnglish = {
     cloudWorkers: "Cloud environments",
     chat: "Chat",
     dashboards: "Dashboards",
-    custodian: "OpenClaw",
+    custodian: "K2",
     profile: "Profile",
     communications: "Communications",
     appearance: "Appearance",
@@ -1334,19 +1334,19 @@ const startupEnglish = {
     suspended: "Suspended",
     retryNow: "Retry now",
     workspace: {
-      header: "OpenClaw",
+      header: "K2",
       tryAgain: "Try again",
       reloadAction: "Reload",
       connecting: {
-        title: "Connecting to OpenClaw",
+        title: "Connecting to K2",
         description: "Your workspace opens as soon as the Gateway answers.",
       },
       starting: {
-        title: "OpenClaw is starting",
+        title: "K2 is starting",
         description: "Hang on while the Gateway gets ready.",
       },
       restarting: {
-        title: "OpenClaw is restarting",
+        title: "K2 is restarting",
         description: "Back in a moment. Your drafts are safe.",
       },
       reconnecting: {
@@ -1354,11 +1354,11 @@ const startupEnglish = {
         description: "No answer from the Gateway yet. We’ll keep trying.",
       },
       pausing: {
-        title: "OpenClaw is pausing",
+        title: "K2 is pausing",
         description: "Finishing what it was doing first.",
       },
       paused: {
-        title: "OpenClaw is paused",
+        title: "K2 is paused",
         description: "Your workspace opens when it resumes.",
       },
       restoring: {
@@ -1370,7 +1370,7 @@ const startupEnglish = {
         description: "Check that it’s running, then try again.",
       },
       reload: {
-        title: "OpenClaw was updated",
+        title: "K2 was updated",
         description: "Reload to get the latest version.",
       },
     },
