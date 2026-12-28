@@ -85,3 +85,60 @@
     transition: none;
   }
 }
+
+
+/* K2 management surfaces: providers, account pickers, and session actions. */
+.shell--k2 .settings-section > .settings-group,
+.shell--k2 .model-providers__provider-list > .settings-group {
+  border-color: var(--k2-hairline);
+  border-radius: 9px;
+  background: var(--k2-surface-raised);
+}
+
+.shell--k2 .settings-section__header {
+  border-color: var(--k2-hairline);
+}
+
+.shell--k2 .model-providers__provider-list {
+  gap: 12px;
+}
+
+.shell--k2 .model-providers__profile {
+  border-color: var(--k2-hairline);
+}
+
+.shell--k2 .model-providers__profile--dragging {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.shell--k2 .session-menu .oc-menu,
+.shell--k2 .sidebar-dropdown .oc-menu {
+  border: 1px solid var(--k2-hairline);
+  border-radius: 9px;
+  box-shadow:
+    0 16px 42px rgb(0 0 0 / 18%),
+    0 2px 8px rgb(0 0 0 / 10%);
+}
+
+.shell--k2 .session-menu__separator {
+  background: var(--k2-hairline);
+}
+
+.shell--k2 .session-menu__item[aria-selected="true"],
+.shell--k2 .session-menu__item:hover:not(:disabled) {
+  background: var(--k2-accent-wash);
+}
+
+.shell--k2 .session-menu__item--destructive:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--danger) 10%, transparent);
+}
+
+.shell--k2 .chat-composer-model-control {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell--k2 .model-providers__profile--dragging {
+    transform: none;
+  }
+}
