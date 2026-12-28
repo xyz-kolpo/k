@@ -351,7 +351,6 @@ describe("Route path contracts", () => {
     [templateCatalogPackageNameFromPath, "/templates/@openclaw/workflow-operator/extra", ""],
     [templateCatalogPackageNameFromPath, "/templates/packages/@maker/travel-planner", ""],
     [templateCatalogPackageNameFromPath, "/templates/packages/%ZZ", ""],
-    [routeIdFromPath, "/agents", ""],
     [terminalSessionIdFromPath, "/terminal/%ZZ", ""],
     [routeIdFromPath, "/terminal/%ZZ", ""],
     [terminalSessionIdFromPath, "/other/terminal/id", "/openclaw"],
@@ -369,7 +368,7 @@ describe("Route path contracts", () => {
   });
 
   it("normalizes an invalid panel once before the startup bridge", async () => {
-    const history = createHistory("/settings/agents/main/unknown", "?probe=1", "#agents");
+    const history = createHistory("/agents/main/unknown", "?probe=1", "#agents");
     const { router } = createTestRouter("agents");
     const agentsList = {
       defaultId: "main",
@@ -389,12 +388,12 @@ describe("Route path contracts", () => {
 
     expect(history.replace).toHaveBeenCalledOnce();
     expect(history.replace).toHaveBeenCalledWith({
-      pathname: "/settings/agents/main",
+      pathname: "/agents/main",
       search: "?probe=1",
       hash: "#agents",
     });
     expect(history.push).not.toHaveBeenCalled();
-    expect(history.location().pathname).toBe("/settings/agents/main");
+    expect(history.location().pathname).toBe("/agents/main");
   });
 
   it.each(["overview", "settings"] as const)(
