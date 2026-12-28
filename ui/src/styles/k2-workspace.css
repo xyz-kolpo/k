@@ -31,3 +31,57 @@
     --shell-focus-duration: 0ms;
   }
 }
+
+/* K2 workspace surfaces: keep the inherited controls, give them one visual language. */
+.shell--k2 {
+  --k2-hairline: color-mix(in srgb, var(--border) 78%, transparent);
+  --k2-surface-raised: color-mix(in srgb, var(--panel) 92%, var(--bg-content, var(--bg)));
+  --k2-accent-wash: color-mix(in srgb, var(--accent) 9%, transparent);
+}
+
+.shell--k2 .sidebar-workspace-header__main {
+  border: 1px solid var(--k2-hairline);
+  border-radius: 8px;
+  background: var(--k2-surface-raised);
+}
+
+.shell--k2 .sidebar-workspace-header__main:hover,
+.shell--k2 .sidebar-workspace-header__main[aria-expanded="true"] {
+  border-color: color-mix(in srgb, var(--accent) 34%, var(--border));
+  background: var(--k2-accent-wash);
+}
+
+.shell--k2 .sidebar-session-toolbar {
+  border-bottom: 1px solid var(--k2-hairline);
+}
+
+.shell--k2 .sidebar-recent-session {
+  border-radius: 7px;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.shell--k2 .sidebar-recent-session[aria-current="page"],
+.shell--k2 .sidebar-recent-session--active {
+  background: var(--k2-accent-wash);
+}
+
+.shell--k2 .chat-pane__header {
+  border-bottom: 1px solid var(--k2-hairline);
+  background: color-mix(in srgb, var(--bg-content, var(--bg)) 94%, var(--panel));
+}
+
+.shell--k2 .chat-main {
+  background: var(--bg-content, var(--bg));
+}
+
+.shell--k2 .chat-main__conversation {
+  scrollbar-gutter: stable;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell--k2 .sidebar-recent-session {
+    transition: none;
+  }
+}
