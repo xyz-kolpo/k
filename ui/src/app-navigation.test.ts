@@ -199,6 +199,19 @@ it("gives Automations, Customize and Activity a sidebar section of their own", (
   ]);
 });
 
+it("places agent and model management in the primary workspace rail", () => {
+  expect(SIDEBAR_NAV_ROUTES).toContain("agents");
+  expect(SIDEBAR_NAV_ROUTES).toContain("model-providers");
+  expect(sidebarViewForPage("agents")).toBeUndefined();
+  expect(sidebarViewForPage("model-providers")).toBeUndefined();
+  expect(visibleSettingsNavigationGroups(true).flatMap((group) => group.routes)).not.toContain(
+    "agents",
+  );
+  expect(visibleSettingsNavigationGroups(true).flatMap((group) => group.routes)).not.toContain(
+    "model-providers",
+  );
+});
+
 it("recognizes plugin hub routes", () => {
   const routes = [
     "plugins",
